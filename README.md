@@ -1,6 +1,6 @@
 # Integration & Integrity
 
-The public website for Integration & Integrity, Joshua Baltzell's AI-integration consultancy for higher education. Live at https://jabaltzell.github.io/Jbaltzell/
+The public website for Integration & Integrity, Joshua Baltzell's AI-integration consultancy for higher education. Live at https://jabaltzell.github.io/integration-integrity/
 
 ## What is here
 
