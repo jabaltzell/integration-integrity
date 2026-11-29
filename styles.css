@@ -1,0 +1,142 @@
+/* Integration & Integrity — Baltzell Dark. Georgia serif throughout. No images. */
+
+:root {
+  --navy: #0b4f6c;
+  --navy-deep: #083a50;
+  --cream: #faf6ef;
+  --paper: #fffdf8;
+  --ink: #1f2a33;
+  --muted: #5a6b76;
+  --orange: #f07d1a;
+  --line: #d9d2c4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--cream);
+}
+
+a { color: var(--navy); }
+a:hover { color: var(--orange); }
+
+.wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+/* Header */
+.site-header { background: var(--navy); color: var(--cream); }
+.site-header .wrap {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: 8px 24px;
+  padding-top: 20px; padding-bottom: 20px;
+}
+.wordmark {
+  font-size: 26px; font-weight: bold; letter-spacing: 0.5px;
+  color: var(--cream); text-decoration: none;
+}
+.wordmark span { color: var(--orange); }
+.site-nav { font-size: 15px; }
+.site-nav a {
+  color: var(--cream); text-decoration: none; margin-left: 18px;
+}
+.site-nav a:hover { color: var(--orange); text-decoration: underline; }
+
+/* Hero */
+.hero { background: var(--navy); color: var(--cream); padding: 56px 0 64px; }
+.hero h1 { font-size: 40px; line-height: 1.2; margin: 0 0 16px; font-weight: bold; }
+.hero .lede { font-size: 21px; line-height: 1.5; margin: 0 0 24px; color: #dce8ee; }
+.hero .rule { width: 72px; height: 4px; background: var(--orange); margin: 0 0 28px; }
+.hero p { margin: 0 0 16px; }
+.hero .statline {
+  margin-top: 32px; padding-top: 20px; border-top: 1px solid #2a6b87;
+  font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; color: #bcd3dd;
+}
+.hero .statline b { color: var(--orange); font-weight: bold; }
+
+/* Buttons */
+.btn {
+  display: inline-block; background: var(--orange); color: #fff;
+  text-decoration: none; font-weight: bold;
+  padding: 12px 26px; border-radius: 3px; margin: 6px 12px 6px 0;
+}
+.btn:hover { background: #d96f0f; color: #fff; }
+.btn.ghost {
+  background: transparent; color: var(--cream);
+  border: 2px solid var(--cream);
+}
+.btn.ghost:hover { border-color: var(--orange); color: var(--orange); }
+.btn.navy { background: var(--navy); }
+.btn.navy:hover { background: var(--navy-deep); }
+
+/* Sections */
+section { padding: 48px 0; }
+section.tint { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+h2 {
+  font-size: 30px; line-height: 1.25; color: var(--navy);
+  margin: 0 0 8px;
+}
+.kicker {
+  font-size: 14px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--orange); font-weight: bold; margin: 0 0 10px;
+}
+h3 { font-size: 21px; color: var(--navy); margin: 28px 0 6px; }
+p { margin: 0 0 16px; }
+ul, ol { margin: 0 0 16px; padding-left: 24px; }
+li { margin-bottom: 8px; }
+blockquote {
+  margin: 28px 0; padding: 4px 0 4px 24px;
+  border-left: 4px solid var(--orange);
+  font-size: 21px; line-height: 1.5; color: var(--navy); font-style: italic;
+}
+blockquote cite { display: block; font-size: 15px; font-style: normal; color: var(--muted); margin-top: 10px; }
+.small { font-size: 15px; color: var(--muted); }
+.center { text-align: center; }
+
+/* Numbered items */
+.num-list { list-style: none; padding: 0; margin: 24px 0 0; }
+.num-list li { margin-bottom: 24px; padding-left: 52px; position: relative; }
+.num-list .n {
+  position: absolute; left: 0; top: 0;
+  font-size: 26px; font-weight: bold; color: var(--orange);
+}
+.num-list h3 { margin-top: 0; }
+
+/* Stat block */
+.stats {
+  display: flex; flex-wrap: wrap; gap: 16px; margin: 28px 0 8px;
+}
+.stat {
+  flex: 1 1 160px; background: var(--paper);
+  border: 1px solid var(--line); border-top: 4px solid var(--orange);
+  padding: 18px; text-align: center;
+}
+.stat .big { font-size: 30px; font-weight: bold; color: var(--navy); }
+.stat .lbl { font-size: 14px; color: var(--muted); margin-top: 4px; }
+
+/* Offer box */
+.offer {
+  background: var(--navy); color: var(--cream);
+  padding: 28px 30px; border-radius: 4px; margin: 28px 0;
+}
+.offer h3 { color: var(--cream); margin-top: 0; }
+.offer p { color: #dce8ee; }
+.offer .btn { margin-top: 8px; }
+
+/* Footer */
+.site-footer {
+  background: var(--navy-deep); color: #bcd3dd;
+  padding: 36px 0; font-size: 15px;
+}
+.site-footer a { color: var(--cream); }
+.site-footer a:hover { color: var(--orange); }
+
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .hero h1 { font-size: 31px; }
+  h2 { font-size: 25px; }
+  .site-nav a { margin-left: 12px; }
+}
